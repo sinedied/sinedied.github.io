@@ -6,6 +6,15 @@
 
 # --- 2026 ---
 
+- date: 2026-11-16
+  conference: Microsoft Ignite
+  title: "Build data-rich apps in Microsoft Fabric"
+  workshop: https://github.com/microsoft/ignite26-PREL40
+
+- date: 2026-10-20
+  conference: Microsoft Frontier Tour Paris
+  title: "GitHub Copilot App: enabling agentic workflow"
+
 - date: 2026-06-02
   conference: Microsoft Build
   title: "Build fast, not fragile with Rayfin and Microsoft Fabric"
