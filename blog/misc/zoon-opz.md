@@ -168,14 +168,14 @@ The 909 is a hybrid machine. Its kick, snare, toms, rim and clap are analog soun
 
 Let's do the math. The closed hat, open hat, crash and ride add up to about 2.6 seconds of audio. In mono, 44.1 kHz and 16 bits, that's **about 230 KB**. My budget? One 50 KB slot, which also needs to hold the synthesis code for all the other sounds. In the end, the samples had to fit in about **25 KB**.
 
-So we had to get creative:
+So I had to get creative:
 
 - **Lower sample rates**: 29.4 kHz for the hats, 25.2 kHz for the crash and ride, with a pre-emphasis to keep the highs crisp.
 - **4 bits per sample** for the core of each sound, in blocks of 32 samples sharing a volume scale. That's about as clean as the 909's original 6-bit ROMs at full level.
 - **3 bits per sample** for the quiet tails, where the original ROMs weren't any better anyway.
 - **Looped tails**: we keep the attack and the body of each cymbal, and the end of the tail is rebuilt as a loop with crossfades, following the original's volume envelope.
 
-That last one took a few rounds. The first loops had an audible tremolo, because they replayed the volume bumps of the source sample. We had to flatten the looped region band by band. Then the open hat sounded like it had a reverb, because its loop came back too often, so it needed to keep more of its original material.
+That last one took a few rounds. The first loops had an audible tremolo, because they replayed the volume bumps of the source sample. I had to flatten the looped region band by band. Then the open hat sounded like it had a reverb, because its loop came back too often, so it needed to keep more of its original material.
 
 The final result uses **51,168 bytes of the 51,200 available**. At one point, there were only **4 bytes** left in the slot. The 808 kit isn't far behind, at 50,744 bytes.
 
