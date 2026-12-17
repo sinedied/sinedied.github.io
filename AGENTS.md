@@ -14,13 +14,14 @@ Personal website of Yohan Lasorsa — Principal Developer Advocate at Microsoft.
 ## Project Structure
 
 ```
+blog/<category>/      # Blog posts (Markdown content collection), media in assets/<slug>/
 src/
 ├── components/       # Lit v3 web components (TypeScript)
 ├── data/             # YAML data files (projects, events)
 ├── layouts/          # Astro layouts (BaseLayout)
-├── lib/              # Shared utilities (config, GitHub API)
-├── pages/            # Astro pages (index, projects, events, help)
-└── styles/           # CSS: base, animations, themes/
+├── lib/              # Shared utilities (config, GitHub API, Markdown plugins, blog media integration)
+├── pages/            # Astro pages (index, projects, events, help, blog)
+└── styles/           # CSS: base, animations, blog, themes/
 public/               # Static assets (.nojekyll)
 .github/workflows/    # GitHub Actions deploy pipeline
 ```
@@ -56,6 +57,9 @@ npm run preview   # Preview production build locally
 - Add/edit projects: `src/data/projects.yaml` (repo slugs; stars/dates fetched via GitHub API)
 - Add/edit events: `src/data/events.yaml` (YAML array of talk objects)
 - Edit social links & personal info: `src/lib/config.ts`
+- Add/edit blog posts: `blog/<category>/<slug>.md` (the filename is the URL slug, `published: false` keeps a post out of the lists but still builds its page). Put its media in `blog/<category>/assets/<slug>/`:
+  - Images: Markdown syntax `![alt](./assets/<slug>/file.png)`, optimized by Astro. A caption is an italic line right below the image, with no blank line in between, so it renders in the same paragraph.
+  - Audio and video: raw HTML with a relative `src`, e.g. `<audio controls preload="metadata" src="./assets/<slug>/demo.mp3"></audio>`, caption on the next line the same way. Astro doesn't process relative paths in raw HTML, so the `blog-media` integration (`src/lib/blog-media.ts`) rewrites them to `/blog/<path under blog/>`, serves the files in dev and copies them to `dist/` on build. Don't put post media in `public/`.
 - Deployment: automatic via GitHub Actions on push to `main`
 
 ## Coding Guidelines

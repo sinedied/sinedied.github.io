@@ -5,12 +5,13 @@ import rehypeExternalLinks from 'rehype-external-links';
 import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 import rehypeSlug from 'rehype-slug';
 import rehypeEmojiSpan from './src/lib/rehype-emoji-span';
+import blogMedia from './src/lib/blog-media';
 
 export default defineConfig({
   site: 'https://sinedied.github.io',
   output: 'static',
   scopedStyleStrategy: 'class',
-  integrations: [lit()],
+  integrations: [lit(), blogMedia()],
   markdown: {
     remarkPlugins: [remarkGfm],
     rehypePlugins: [

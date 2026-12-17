@@ -249,13 +249,26 @@
   margin: var(--space-md) 0 0;
 }
 
-/* Image caption — italic text after an image in the same paragraph */
-.prose p > img + em {
+/* Media caption — italic text right after an image or an audio player, in the same paragraph */
+.prose p > img + em,
+.prose p > audio + em {
   display: block;
   color: var(--term-dim);
   font-size: var(--font-size-sm);
   margin-top: var(--space-xs);
   margin-bottom: var(--space-md);
+}
+
+/* ── Audio ──────────────────────────────────────────── */
+.prose audio {
+  display: block;
+  width: 100%;
+  margin: var(--space-md) 0 0;
+  color-scheme: dark;
+}
+
+[data-theme="modern-minimal-light"] .prose audio {
+  color-scheme: light;
 }
 
 /* ── Horizontal Rules ───────────────────────────────── */
