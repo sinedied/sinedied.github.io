@@ -1,6 +1,6 @@
 ---
 title: My OP-Z was ahead of its time
-published: false
+published: true
 description: "How I built zoon, new synths, drum machines and effects for teenage engineering's OP-Z, with AI agents: no documentation, no firmware mods, a TR-909 squeezed into 50 KB, and a year of work done in six weeks."
 tags: music, synth, ai, dsp
 cover_image: ''
