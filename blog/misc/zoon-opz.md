@@ -87,7 +87,7 @@ Take **fuse**, a two-operator FM synth. On it, the filter knob becomes the FM fe
 The other synths follow the same idea:
 
 - **supasaw**: the first synth I built. The only synth sample I ever used was a fat supersaw, as the official synths are a bit on thin side. So I definitely wanted to bring some classic trance sounds, with extra wide stereo. Did I mention some zoon synths are stereo? Pan here adjusts the stereo spread.
-- **ph3**: built after the classic TB-303, with its squelchy resonant filter and slides, then pushed a bit further with extended range, modulation and a built-in distortion pedal. Because we already need a 303, right? 🙂
+- **ph3**: built after the classic TB-303, with its squelchy resonant filter and slides, then pushed a bit further with extended range, modulation and a built-in distortion pedal. Because we all need a 303, right? 🙂
 - **bonze**: this is based on my vst (not public yet) largely inspired by the Delay Lama, one of my favorite synths of all time. Bringing it to my pocket with the OP-Z was a no brainer. The filter has been replaced it with formant controls.
 
 I know this makes my engines less accessible than the built-in ones: you need to read the docs to know what each knob does. But that was also the goal: to add more depth and possibilities to the machine, not to replace what's already there. Each engine has its own guide on the [engines page](https://sinedied.github.io/zoon/#/engines), with a player to try it right in the browser before installing it.
